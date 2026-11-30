@@ -1,0 +1,83 @@
+import { LiveClass, ChatMessage } from '../types';
+
+export const mockLiveClasses: LiveClass[] = [
+  {
+    id: 'live-class-1',
+    courseBatchId: 'course-batch-2',
+    courseTitle: 'Class 9th & 10th Sanskrit Board Prep',
+    courseTitleHi: 'कक्षा ९वीं व १०वीं संस्कृत बोर्ड तैयारी',
+    topic: 'Samas Vigraha Tricks & Board Past Papers Deep Dive',
+    topicHi: 'समास विग्रह ट्रिक्स एवं बोर्ड परीक्षा के पिछले प्रश्नों का हल',
+    instructorName: 'Acharya Girdhari Narayan Sahu',
+    date: 'Today',
+    time: '6:30 PM - 7:30 PM IST',
+    durationMinutes: 60,
+    status: 'live',
+    meetingRoomId: 'sanskrit-live-101',
+    activeStudentsCount: 38,
+  },
+  {
+    id: 'live-class-2',
+    courseBatchId: 'course-batch-1',
+    courseTitle: 'Class 6th to 8th Sanskrit (Foundation)',
+    courseTitleHi: 'कक्षा ६ठी से ८वीं फाउंडेशन बैच',
+    topic: 'Ruchira Chapter 4: Hasyabalkavisammelanam Recitation',
+    topicHi: 'रुचिरा पाठ ४: हास्यबालकविसम्मेलनम् अन्वय एवं उच्चारण',
+    instructorName: 'Acharya Girdhari Narayan Sahu',
+    date: 'Tomorrow',
+    time: '5:00 PM - 6:00 PM IST',
+    durationMinutes: 60,
+    status: 'upcoming',
+    meetingRoomId: 'sanskrit-live-102',
+    activeStudentsCount: 0,
+  },
+  {
+    id: 'live-class-3',
+    courseBatchId: 'course-batch-3',
+    courseTitle: '1-on-1 Personalized Mentorship',
+    courseTitleHi: '१-ऑन-१ व्यक्तिगत मेंटरशिप',
+    topic: 'Private Session: Shloka Meter (Anushtup Chhanda) & Geeta Dhyanam',
+    topicHi: 'व्यक्तिगत सत्र: अनुष्टुप् छन्द एवं गीता ध्यानम्',
+    instructorName: 'Acharya Girdhari Narayan Sahu',
+    date: 'Tomorrow',
+    time: '8:00 PM - 9:00 PM IST',
+    durationMinutes: 60,
+    status: 'upcoming',
+    meetingRoomId: 'sanskrit-live-103',
+    activeStudentsCount: 0,
+  },
+];
+
+export const initialLiveChatMessages: ChatMessage[] = [
+  {
+    id: 'm-1',
+    senderName: 'Acharya Girdhari Narayan Sahu',
+    senderRole: 'admin',
+    text: 'नमो नमः सर्वेभ्यः छात्रेभ्यः! Welcome all. Today we will solve Tatpurush and Bahuvrihi Samas together.',
+    timestamp: '6:31 PM',
+    isTeacher: true,
+  },
+  {
+    id: 'm-2',
+    senderName: 'Rohan Sharma',
+    senderRole: 'student',
+    text: 'प्रणाम गुरुजी! Please explain Pitambarah vs Pitambaram difference again.',
+    timestamp: '6:33 PM',
+  },
+  {
+    id: 'm-3',
+    senderName: 'Ananya Verma',
+    senderRole: 'student',
+    text: 'Guruji, in Bahuvrihi is third person always prominent?',
+    timestamp: '6:34 PM',
+  },
+  {
+    id: 'm-4',
+    senderName: 'Acharya Girdhari Narayan Sahu',
+    senderRole: 'admin',
+    text: 'उत्तमः प्रश्नः! Yes Ananya, अन्यपदप्रधानो बहुव्रीहिः। Look at the digital slate now.',
+    timestamp: '6:35 PM',
+    isTeacher: true,
+  },
+];
+

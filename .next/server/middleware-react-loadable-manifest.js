@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST="{\"pages\\\\dashboard\\\\practice.tsx -> canvas-confetti\":{\"id\":\"pages\\\\dashboard\\\\practice.tsx -> canvas-confetti\",\"files\":[\"static/chunks/node_modules_canvas-confetti_dist_confetti_module_mjs.js\"]}}"
